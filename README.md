@@ -1,5 +1,9 @@
 # 👋 Welcome to the HasData Community!
 
+Questions about any of the [HasData APIs](https://hasdata.com/apis/?utm_source=github&utm_medium=syndication&utm_campaign=community) are welcome here.
+
+[Get an API key](https://app.hasdata.com/sign-up?utm_source=github&utm_medium=syndication&utm_campaign=community) | [API documentation](https://docs.hasdata.com/introduction?utm_source=github&utm_medium=syndication&utm_campaign=community)
+
 Here you can ask questions, share ideas, and discuss web scraping with other developers.
 
 ## 🚀 Get Involved
